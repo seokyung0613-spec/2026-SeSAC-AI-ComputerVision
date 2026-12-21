@@ -170,6 +170,7 @@ git push
 ### Before
 
 > 코딩과 ai 지식 습득 및 활용
+> ChatGPT
 
 
 ### During
